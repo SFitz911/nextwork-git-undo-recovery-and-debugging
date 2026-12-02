@@ -1,0 +1,6 @@
+$ bash post-publish.sh
+
+a814c73b471f53b161bb2effe93db8d0fb82d89b	refs/tags/v1.0.0
+cb03ebf8499e9fab6f41925fd7c9c27b19c25152	refs/tags/v1.0.0^{}
+
+[exit code 0]
